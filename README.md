@@ -1,0 +1,1 @@
+We will release the inference code here after publication, pending ethical review and institutional approval. In addition, a small subset of the data may be made available upon request, subject to prior approval from the Uganda team.
